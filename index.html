@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="社会心理学综述课的支架式学习平台。按需获得提示，在新情境中独立应用所学。">
+  <title>支架课堂 · 社会心理学综述</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="layout">
+    <aside class="sidebar" aria-label="课程导航">
+      <a class="brand" href="#overview" aria-label="支架课堂 · 课堂概览">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span><strong>支架课堂</strong><small>社会心理学</small></span>
+      </a>
+      <nav class="nav" aria-label="学生端">
+        <a href="#overview" data-route="overview"><span data-icon="grid" aria-hidden="true"></span>课堂概览</a>
+        <a href="#lesson" data-route="lesson"><span data-icon="chat" aria-hidden="true"></span>学习对话</a>
+        <a href="#test" data-route="test"><span data-icon="check" aria-hidden="true"></span>独立测验</a>
+        <a href="#report" data-route="report"><span data-icon="chart" aria-hidden="true"></span>学习报告</a>
+      </nav>
+      <div class="side-footer">
+        <a href="#teacher" data-route="teacher"><span data-icon="settings" aria-hidden="true"></span>教师工作台</a>
+        <p><span class="status-dot"></span>进度保存在本机</p>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <span class="breadcrumb">心理学基本问题研究 <span aria-hidden="true">/</span> <strong id="page-name">课堂概览</strong></span>
+        <a class="text-link top-report" href="#report"><span data-icon="chart" aria-hidden="true"></span> 查看进度</a>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
